@@ -70,6 +70,7 @@ The servo uses a 50 Hz PWM signal (20 ms period). A 1 ms pulse is the closed pos
 ## Tools
 - Keil uVision4 (ARM compiler)
 - Proteus (simulation)
+- Flash magic(upload hex file)
 
 ## Author
 
